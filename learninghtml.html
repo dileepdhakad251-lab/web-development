@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .form-box{
+            width: 500px;
+            margin: 30px auto;
+            background-color: rgb(231, 199, 199);
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid rgb(224, 30, 30);
+        }
+
+        h2{
+            text-align: center;
+            color: rgb(70, 178, 81);
+        }
+
+        label{
+            font-weight: bold;
+        }
+
+        input, textarea, select{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        input[type="radio"]{
+            width: auto;
+        }
+
+        button{
+            width: 100%;
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+            font-size: 16px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h2>Job Application Form</h2>
+
+<form>
+
+<label>Full Name:</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email:</label>
+<input type="email" placeholder="Enter your email">
+
+<label>Mobile Number:</label>
+<input type="tel" placeholder="Enter mobile number">
+
+<label>Date of Birth:</label>
+<input type="date">
+
+<label>Gender:</label><br>
+
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+
+<br><br>
+
+<label>Position Applying For:</label>
+
+<select>
+    <option>Web Developer</option>
+    <option>Software Engineer</option>
+    <option>Data Analyst</option>
+</select>
+
+<label>Experience:</label>
+<input type="number" placeholder="Years of experience">
+
+<label>Skills:</label>
+<textarea rows="4" placeholder="Enter your skills"></textarea>
+
+<label>Upload Resume:</label>
+<input type="file">
+
+<button type="submit">
+Submit Application
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
