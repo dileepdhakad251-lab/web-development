@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My project</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            width: 100vw;
+            height: 8vh;
+            font-size: 50px;
+            display: flex;
+            flex-direction:row;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav p{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        body{
+            width: 100vw;
+            min-height: 100vh;
+            margin: 0px;
+            padding:0px;
+            background-color: rgb(26, 110, 183);
+        }
+        .logo{
+            width: 50px;
+            height: 50px;
+            margin-left: 20px;
+            padding-top: 3px;
+            border-radius: 10px;
+        }
+        ul{
+            margin: 0px;
+            padding: 0px;
+            list-style: none;
+        }
+        li{
+            display: inline-block;
+            padding-right: 30px;
+        }
+        li a{
+            text-decoration: none;
+            color:white;
+            
+        }
+        a:hover{
+            color: red;
+        }
+        div h1{
+            text-align: center;
+       }
+       .character{
+        width: 1100px;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 100px;
+        text-align: center;
+       }
+       .char1{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+       }
+
+       .naruto{
+        width: 300px;
+        height: 300px;
+       }
+       .sasuke{
+         width: 300px;
+        height: 300px;
+       }
+       .sakura{
+         width: 300px;
+        height: 300px;
+       }
+    </style>
+</head>
+<body>
+    <nav> 
+        <img src="naruto logo manga title.jpeg"  class="logo">
+        <p>Naruto Fan Page</p>
+        <ul>
+            <li><a href="#"> home</a></li>
+            <li><a href="#"> about</a></li>
+            <li><a href="#">contact</a></li>
+
+        </ul>
+    </nav>
+    <div class="character">
+        <h1>MAIN CHARACTERS</h1>
+        <div class="char1">
+        <img src="https://i.pinimg.com/1200x/3f/3c/61/3f3c613ce1210f7f1040c1c600eb09f6.jpg" alt="image" class="naruto">
+         <p>Naruto Uzumaki</p>
+        <img src="https://i.pinimg.com/736x/af/f8/da/aff8da119759adcb69f3fb0b51cf1f65.jpg" alt="image" class="sasuke">
+         <p>Sasuke Uchiha</p>
+        <img src="https://i.pinimg.com/736x/f9/06/72/f90672ee7f5bfb484b6d1f2f3fe369c8.jpg" alt="image" class="sakura">
+        <p>Sakura Haruno</p>
+        </div>
+    </div>
+
+</body>
+</html>
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime World</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#2d3241;
+            color:white;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+        }
+
+        /* Navbar */
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            
+            align-items:center;
+            padding:25px 0;
+        }
+
+        .logo{
+            font-size:60px;
+            font-weight:bold;
+            color:#7057ff;
+        }
+
+        .nav-links{
+            display:flex;
+            gap:30px;
+            list-style:none;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            font-size: 30px;
+            color:rgb(188, 18, 140);
+            transition:.3s;
+        }
+
+        .nav-links a:hover{
+            color:#6cf907;
+            border: 4px;
+            border: solid rgb(106, 106, 43);
+        }
+
+        .signup{
+            background:#166694;
+            color:black;
+            border:none;
+            padding:12px 28px;
+            border-radius:30px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        /* Hero Section */
+
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            min-height:80vh;
+        }
+
+        .left{
+            width:40%;
+        }
+
+        .left h1{
+            font-size:65px;
+            line-height:1.1;
+            margin-bottom:20px;
+        }
+
+        .left p{
+            color:#c9c9c9;
+            line-height:1.8;
+            margin-bottom:30px;
+        }
+
+        .watch-btn{
+            background:#9cff57;
+            color:black;
+            border:none;
+            padding:15px 35px;
+            border-radius:30px;
+            font-weight:bold;
+            cursor:pointer;
+            box-shadow:0 0 20px #9cff57;
+        }
+
+        /* Stats */
+
+        .stats{
+            display:flex;
+            gap:60px;
+            margin-top:60px;
+        }
+
+        .stat h2{
+            font-size:65px;
+        }
+
+        .stat p{
+            color:#bbb;
+            font-size:20px;
+        }
+
+        /* Right Side */
+
+        .right{
+            width:50%;
+            position:relative;
+            height:500px;
+        }
+
+        .anime{
+            position:absolute;
+            transition:.5s;
+        }
+
+        .anime:hover{
+            transform:scale(2.0);
+        }
+
+        .tanjiro{
+            width:280px;
+            left:0;
+            bottom:20px;
+        }
+
+        .naruto{
+            width:280px;
+            left:320px;
+            bottom:40px;
+            z-index:2;
+        }
+
+        .luffy{
+            width:250px;
+            right:0;
+            bottom:20px;
+        }
+
+        .circle{
+            width:350px;
+            height:350px;
+            background:#9cff57;
+            border-radius:50%;
+            filter:blur(120px);
+            position:absolute;
+            top:60px;
+            left:150px;
+            opacity:.6;
+        }
+
+        /* Responsive */
+
+        @media(max-width:900px){
+
+            .hero{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .left,
+            .right{
+                width:100%;
+            }
+
+            .left h1{
+                font-size:45px;
+            }
+
+            .stats{
+                justify-content:center;
+            }
+
+            .right{
+                margin-top:50px;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <nav>
+
+        <div class="logo">ANIME</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Anime</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Series</a></li>
+            <li><a href="#">Help</a></li>
+        </ul>
+
+        <button class="signup">Sign Up</button>
+
+    </nav>
+
+    <section class="hero">
+
+        <div class="left">
+
+            <h1>See The World Famous Anime</h1>
+
+            <p>
+                Watch your favourite anime series and movies.
+                Explore Naruto, One Piece, Demon Slayer and
+                many more amazing anime shows.
+            </p>
+
+            <button class="watch-btn">Let's Watch</button>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <h2>15+</h2>
+                    <p>Years Experience</p>
+                </div>
+
+                <div class="stat">
+                    <h2>1200+</h2>
+                    <p>Anime Listed</p>
+                </div>
+
+                <div class="stat">
+                    <h2>4K</h2>
+                    <p>Quality</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="right">
+
+            <div class="circle"></div>
+
+            <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/6cf656d5-e0e6-4af5-bb55-61f494ab9101/dfrtegj-df3a4a74-af5a-4b11-a652-6f799132d0b3.png/v1/fill/w_1280,h_1600,q_80,strp/tanjiro_by_doczinart_dfrtegj-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTYwMCIsInBhdGgiOiJcL2ZcLzZjZjY1NmQ1LWUwZTYtNGFmNS1iYjU1LTYxZjQ5NGFiOTEwMVwvZGZydGVnai1kZjNhNGE3NC1hZjVhLTRiMTEtYTY1Mi02Zjc5OTEzMmQwYjMucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.TaP3oQp1MhV1H6hB9WX-ArVP3NnhjGFSZMbTqTbWjCM" class="anime tanjiro">
+
+            <img src="https://tse4.mm.bing.net/th/id/OIP.kPotDC_FESrLH6gkY-QDPwHaFb?pid=Api&P=0&h=180" class="anime naruto">
+
+            <img src="https://wallpapercave.com/wp/wp5196725.png" class="anime luffy">
+
+        </div>
+
+    </section>
+
+</div>
+
+</body>
+</html>
+-->
+

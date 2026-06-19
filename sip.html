@@ -3,18 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sippractice</title>
+    <title>Document</title>
+    <style>
+        .container{
+      display: grid;
+      height: 99vh;
+      grid-template-columns: 200px 1fr 200px;
+      grid-template-rows: 60px 1fr 60px;
+      grid-template-areas: 
+         "navbar navbar navbar"
+         "sidebar main sidebar-right"
+         "footer footer footer";
+      gap: 4px;;
+      color: aliceblue;
+      text-align: center;
+        }
+        .a{
+            border: 2px solid black;
+        }
+    </style>
 </head>
 <body>
-    <ul>
-        <li>apple </li>
-        <li>pineapple</li>
-        <li>papaya</li>
-    </ul>
-    <ol type="A" start="1">
-        <li>rakesh</li>
-        <li>himesh</li>
-        <li>rajendra</li>
-    </ol>
+    <div class="a">
+    <div class="a">NAVBAR</div>
+    <div class="a">SIDEBAR</div>
+    <div class="a">MAIN CONTENT</div>
+    <div class="a">RIGHT</div>
+    <div class="a">FOOTER</div>
+  </div></body>
 </body>
 </html>

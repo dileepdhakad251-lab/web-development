@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transform & transition</title>
+    <style>
+        .container{
+            background-color: aqua;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            height: 200px;
+            width: 300px;
+            background-color: red;
+            color: black;
+            transition: .8s;
+            transition: all 2s ease-in;
+            /* transition-property: transform;
+            transition-duration: 3s;
+            transition-timing-function: ease-in-out; */
+            /* transition-delay: 4s; */
+
+            /* transform: translate(400px); */
+            /* transform: rotate(75deg); */
+            /* transform: scale(1.8); */
+            /* transform: skew(45deg); */
+        }
+        .img{
+            height: 150px;
+            width: 250px;
+        }
+        .box:hover{
+            background-color: yellow;
+            transform: scale(1.8);
+            scale : 1.8;
+            rotate: 45deg;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            <img src="naruto logo manga title.jpeg" class="img">
+        </div>
+    </div>
+</body>
+</html>

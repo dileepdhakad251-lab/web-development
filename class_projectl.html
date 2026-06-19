@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+    .container{
+      width: 99vw;
+      height: 99vh;
+      display: grid;
+      grid-template-columns: 200px 1fr 360px;
+      grid-template-rows: 70px 1fr;
+      grid-template-areas: 
+      "navbar navbar navbar"
+      "sidebar main right-sidebar";
+    }
+    .nav{
+      grid-area: navbar;
+      display: flex;
+      align-items: center;
+      border: 1px solid #e1dddd;
+      background-color: aquamarine;
+      /* background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px); */
+      position: sticky;
+      top: 0;
+    }
+
+    .nav-items{
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      padding-left: 5px ;
+    }
+    /* .ball{
+            width: 50px;
+            height: 50px;
+            background-color: red;
+            border: none;
+            border-radius: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.9);
+            animation: ds 3s ease-in-out infinite ;
+        } 
+        @keyframes ds{
+        0%{
+        transform: translateX(0);
+        opacity: 1;
+        }
+        50%{
+        transform: translateX(500px);
+        opacity: 1;
+        }
+        100%{
+        transform: translateX(0);
+        opacity: 1;
+        }
+    } */
+    .search-box{
+       display: flex;
+       width: 250px;
+       height: 33px;
+       background-color: #f2f2f2;
+       border-radius: 33px;
+       padding: 0 15px;
+       gap: 10px;
+    }
+    .search-box input{
+      width: 100%;
+      outline: none;
+      border: none;
+      background-color: transparent;
+      font-size: 20px;
+    }
+    .right-nav-item{
+      display:flex ;
+      align-items: center;
+      gap: 40px;
+      font-size: 20px;
+      margin-left: auto;
+      padding-right: 20px;
+      
+    }
+    .getapp{
+      width: 90px;
+      height: 40px;
+      background-color:black;
+      text-align: center;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+    }
+    .d{
+      width: 40px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: black;
+      border: none;
+      border-radius: 100px;
+      color: white;
+      font-size: 20px;
+    }
+    .sidebar{
+      grid-area: sidebar;
+      background-color: #e1dddd;
+    }
+    .menu-item{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    margin-top:20px;
+    text-decoration: none;
+    font-size: 20px;
+    color:gray;
+    transition: .3s;
+    }
+    .menu-item:hover{
+      color:black;
+      transform: scaleY(1.5);
+    }
+    .downsidebar{
+      width: 200px;
+      height: 200px;
+      border: 1px solid rgb(213, 206, 206);
+      display: flex;
+      justify-content: center;
+      margin-top: 70px;
+      align-items: center;
+      font-size: 20px;
+      gap: 10px;
+    }
+    .main{
+      grid-area: main;
+      border: 1px solid #e1dddd;
+      font-size: 20px;
+      color: darkslategray;
+      
+    }
+    .main-item{
+      width: auto;
+      height: 50px;
+      padding-left: 10px;
+      background-color: #f2f2f2;
+      border: 1px solid #e1dddd;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      position: sticky;
+      top: 70px;
+    }
+    .content{
+      width: 1000px;
+      height: 250px;
+      padding: 5px 10px 0px 20px;
+      font-size: 25px;
+      border: 1px solid #e1dddd;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+    .content div{
+      margin-top: 50px;
+      margin-left: 20px;
+    }
+    .content1img{
+      width: 175px;
+      height: 175px;
+      object-fit:cover;
+    }
+    .content-icon{
+      display: flex;
+      justify-content:right;
+      gap: 20px;
+    }
+    /*.main-heading{
+      width:500px;
+      height: 60px;
+      margin-left: 70px;
+      background-color:rgb(202, 199, 199);
+      font-style:unset; */
+      /* text-align: center; */
+      /* align-items: center; */
+      /* display: flex;
+      justify-content: center; */
+      
+      /* animation: dhakad 2s ease-in-out  infinite 2s ;
+    }
+    @keyframes dhakad {
+      0%{
+        transform: translate(0px);
+        opacity:1;
+      }
+      50%{
+        transform: translate(350px);
+        opacity:1;
+      }
+      100%{
+        transform: translate(0px);
+        opacity:1;
+      }
+      
+    }*/
+    .right-sidebar{ 
+      grid-area: right-sidebar;
+      background-color: rgb(235, 216, 216);
+      text-align: center;
+      font-size: 25px;
+    }
+    .logo{
+      width: 20px;
+      height: 10px;
+    }
+    
+   
+  </style>
+</head>
+<body>
+<div class="container">
+  <nav class="nav">
+    <div class="nav-items">
+    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="none" viewBox="0 0 24 24"><path fill="currentColor" d="M20.6 17.51a.5.5 0 0 1 0 .98l-.1.01h-17a.5.5 0 0 1 0-1h17zm0-6a.5.5 0 0 1 0 .98l-.1.01h-17a.5.5 0 0 1 0-1h17zm0-6a.5.5 0 0 1 0 .98l-.1.01h-17a.5.5 0 0 1 0-1h17z"></path></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="150" height="35" fill="none" aria-labelledby="wordmark-medium-desc" viewBox="0 0 719 160" class="bv bw bx"><desc id="wordmark-medium-desc">Medium Logo</desc><path fill="#242424" d="m174.104 9.734.215-.047V8.02H130.39L89.6 103.89 48.81 8.021H1.472v1.666l.212.047c8.018 1.81 12.09 4.509 12.09 14.242V137.93c0 9.734-4.087 12.433-12.106 14.243l-.212.047v1.671h32.118v-1.665l-.213-.048c-8.018-1.809-12.089-4.509-12.089-14.242V30.586l52.399 123.305h2.972l53.925-126.743V140.75c-.687 7.688-4.721 10.062-11.982 11.701l-.215.05v1.652h55.948v-1.652l-.215-.05c-7.269-1.639-11.4-4.013-12.087-11.701l-.037-116.774h.037c0-9.733 4.071-12.432 12.087-14.242m25.555 75.488c.915-20.474 8.268-35.252 20.606-35.507 3.806.063 6.998 1.312 9.479 3.714 5.272 5.118 7.751 15.812 7.368 31.793zm-.553 5.77h65.573v-.275c-.186-15.656-4.721-27.834-13.466-36.196-7.559-7.227-18.751-11.203-30.507-11.203h-.263c-6.101 0-13.584 1.48-18.909 4.16-6.061 2.807-11.407 7.003-15.855 12.511-7.161 8.874-11.499 20.866-12.554 34.343q-.05.606-.092 1.212a50 50 0 0 0-.065 1.151 85.807 85.807 0 0 0-.094 5.689c.71 30.524 17.198 54.917 46.483 54.917 25.705 0 40.675-18.791 44.407-44.013l-1.886-.664c-6.557 13.556-18.334 21.771-31.738 20.769-18.297-1.369-32.314-19.922-31.042-42.395m139.722 41.359c-2.151 5.101-6.639 7.908-12.653 7.908s-11.513-4.129-15.418-11.63c-4.197-8.053-6.405-19.436-6.405-32.92 0-28.067 8.729-46.22 22.24-46.22 5.657 0 10.111 2.807 12.236 7.704zm43.499 20.008c-8.019-1.897-12.089-4.722-12.089-14.951V1.309l-48.716 14.353v1.757l.299-.024c6.72-.543 11.278.386 13.925 2.83 2.072 1.915 3.082 4.853 3.082 8.987v18.66c-4.803-3.067-10.516-4.56-17.448-4.56-14.059 0-26.909 5.92-36.176 16.672-9.66 11.205-14.767 26.518-14.767 44.278-.003 31.72 15.612 53.039 38.851 53.039 13.595 0 24.533-7.449 29.54-20.013v16.865h43.711v-1.746zM424.1 19.819c0-9.904-7.468-17.374-17.375-17.374-9.859 0-17.573 7.632-17.573 17.374s7.721 17.374 17.573 17.374c9.907 0 17.375-7.47 17.375-17.374m11.499 132.546c-8.019-1.897-12.089-4.722-12.089-14.951h-.035V43.635l-43.714 12.551v1.705l.263.024c9.458.842 12.047 4.1 12.047 15.152v81.086h43.751v-1.746zm112.013 0c-8.018-1.897-12.089-4.722-12.089-14.951V43.635l-41.621 12.137v1.71l.246.026c7.733.813 9.967 4.257 9.967 15.36v59.279c-2.578 5.102-7.415 8.131-13.274 8.336-9.503 0-14.736-6.419-14.736-18.073V43.638l-43.714 12.55v1.703l.262.024c9.459.84 12.05 4.097 12.05 15.152v50.17a56.3 56.3 0 0 0 .91 10.444l.787 3.423c3.701 13.262 13.398 20.197 28.59 20.197 12.868 0 24.147-7.966 29.115-20.43v17.311h43.714v-1.747zm169.818 1.788v-1.749l-.213-.05c-8.7-2.006-12.089-5.789-12.089-13.49v-63.79c0-19.89-11.171-31.761-29.883-31.761-13.64 0-25.141 7.882-29.569 20.16-3.517-13.01-13.639-20.16-28.606-20.16-13.146 0-23.449 6.938-27.869 18.657V43.643L545.487 55.68v1.715l.263.024c9.345.829 12.047 4.181 12.047 14.95v81.784h40.787v-1.746l-.215-.053c-6.941-1.631-9.181-4.606-9.181-12.239V66.998c1.836-4.289 5.537-9.37 12.853-9.37 9.086 0 13.692 6.296 13.692 18.697v77.828h40.797v-1.746l-.215-.053c-6.94-1.631-9.18-4.606-9.18-12.239V75.066a42 42 0 0 0-.578-7.26c1.947-4.661 5.86-10.177 13.475-10.177 9.214 0 13.691 6.114 13.691 18.696v77.828z"></path></svg>
+    <!-- <div class="ball">ball</div> -->
+      <div class="search-box">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4.092 11.06a6.95 6.95 0 1 1 13.9 0 6.95 6.95 0 0 1-13.9 0m6.95-8.05a8.05 8.05 0 1 0 5.13 14.26l3.75 3.75a.56.56 0 1 0 .79-.79l-3.73-3.73A8.05 8.05 0 0 0 11.042 3z" clip-rule="evenodd"></path></svg>
+        <input type="text" placeholder="search">
+      </div>
+    </div>
+    <div class="right-nav-item">
+      <span class="getapp">Get App </span>
+      <span class="write"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" d="M14 4a.5.5 0 0 0 0-1zm7 6a.5.5 0 0 0-1 0zm-7-7H4v1h10zM3 4v16h1V4zm1 17h16v-1H4zm17-1V10h-1v10zm-1 1a1 1 0 0 0 1-1h-1zM3 20a1 1 0 0 0 1 1v-1zM4 3a1 1 0 0 0-1 1h1z"></path><path stroke="currentColor" d="m17.5 4.5-8.458 8.458a.25.25 0 0 0-.06.098l-.824 2.47a.25.25 0 0 0 .316.316l2.47-.823a.25.25 0 0 0 .098-.06L19.5 6.5m-2-2 2.323-2.323a.25.25 0 0 1 .354 0l1.646 1.646a.25.25 0 0 1 0 .354L19.5 6.5m-2-2 2 2"></path></svg>  Write</span>
+      <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" d="M15 18.5a3 3 0 1 1-6 0"></path><path stroke="currentColor" stroke-linejoin="round" d="M5.5 10.532V9a6.5 6.5 0 0 1 13 0v1.532c0 1.42.564 2.782 1.568 3.786l.032.032c.256.256.4.604.4.966v2.934a.25.25 0 0 1-.25.25H3.75a.25.25 0 0 1-.25-.25v-2.934c0-.363.144-.71.4-.966l.032-.032A5.35 5.35 0 0 0 5.5 10.532Z"></path></svg></span>
+      <span class="d">D</span>
+    </div>
+  
+  </nav>
+  <aside class="sidebar">
+    <a href="#" class="menu-item active">
+      <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.75v10.5c0 .138.112.25.25.25h5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v5.5c0 .138.112.25.25.25h5a.25.25 0 0 0 .25-.25v-10.5M22 9l-9.1-6.825a1.5 1.5 0 0 0-1.8 0L2 9"></path></svg></span>
+      <span>Home</span>
+      <br>
+    </a>
+    <a href="#" class="menu-item">
+      <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" d="M6.44 6.69a1.5 1.5 0 0 1 1.06-.44h9a1.5 1.5 0 0 1 1.06.44l.354-.354-.353.353A1.5 1.5 0 0 1 18 7.75v14l-5.694-4.396-.306-.236-.306.236L6 21.75v-14c0-.398.158-.78.44-1.06Z"></path><path stroke="currentColor" stroke-linecap="round" d="M12.5 2.75h-8a2 2 0 0 0-2 2v11.5"></path></svg></span>
+      <span>Library</span>
+      <br>
+    </a>
+    <a href="#" class="menu-item">
+      <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.5" stroke="currentColor"></circle><path stroke="currentColor" stroke-linecap="round" d="M3.5 21.5v-4.342C3.5 15.414 7.306 14 12 14s8.5 1.414 8.5 3.158V21.5"></path></svg></span>
+      <span>Profile</span>
+      <br>
+    </a>
+    <a href="#" class="menu-item">
+      <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" d="M4.75 21.5h14.5a.25.25 0 0 0 .25-.25V2.75a.25.25 0 0 0-.25-.25H4.75a.25.25 0 0 0-.25.25v18.5c0 .138.112.25.25.25Z"></path><path stroke="currentColor" stroke-linecap="round" d="M8 8.5h8M8 15.5h5M8 12h8"></path></svg></span>
+      <span>Stories</span>
+      <br>
+    </a>
+    <a href="practice2.html" class="menu-item">
+      <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="none" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" d="M2.75 19h4.5a.25.25 0 0 0 .25-.25v-6.5a.25.25 0 0 0-.25-.25h-4.5a.25.25 0 0 0-.25.25v6.5c0 .138.112.25.25.25ZM9.75 19h4.5a.25.25 0 0 0 .25-.25V8.25a.25.25 0 0 0-.25-.25h-4.5a.25.25 0 0 0-.25.25v10.5c0 .138.112.25.25.25ZM16.75 19h4.5a.25.25 0 0 0 .25-.25V4.25a.25.25 0 0 0-.25-.25h-4.5a.25.25 0 0 0-.25.25v14.5c0 .138.112.25.25.25Z"></path></svg></span>
+      <span>State</span>
+      <br>
+    </a>
+    <div class="downsidebar">
+      <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" d="M3.497 14.306a4.4 4.4 0 0 0-.99 1.489 4 4 0 0 0-.759.51c-.369.324-.498.613-.498.853V21.5a.5.5 0 0 1-1 0v-4.342c0-.632.346-1.174.838-1.605.492-.433 1.176-.8 1.977-1.097q.21-.078.432-.15m9.753-.806c2.39 0 4.578.359 6.185.956.801.298 1.485.664 1.977 1.097.492.431.838.973.838 1.605V21.5a.5.5 0 0 1-1 0v-4.342c0-.24-.13-.53-.498-.853s-.93-.638-1.666-.911c-1.47-.546-3.533-.894-5.836-.894s-4.367.348-5.836.894c-.737.273-1.298.588-1.666.91-.369.325-.498.614-.498.854V21.5a.5.5 0 0 1-1 0v-4.342c0-.632.346-1.174.838-1.605.492-.433 1.176-.8 1.977-1.097 1.607-.597 3.794-.956 6.185-.956m0-11.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10m-4.998.1c-.44.45-.822.957-1.129 1.512A4 4 0 0 0 5.25 7c0 1.428.749 2.68 1.874 3.388.308.555.69 1.063 1.132 1.512a5.001 5.001 0 0 1-.004-9.8m4.998.9a4 4 0 1 0 0 8 4 4 0 0 0 0-8"></path></svg></span>
+      <span>following</span>
+      <!-- <div class="downsidebar2">
+      <span >find writes and publication to follow </span>
+      <span>See Suggestion</span>
+      </div> -->
+    </div>
+  </aside>
+  <main class="main">
+    <nav class="main-item">
+    <span><a href="#">For you</a></span>
+    <span><a href="#">Features</a></span>
+    </nav>
+    <div class="content">
+      <div>
+      <p>this is website of web development</p>
+      <h2>web development</h2>
+      <p>this website is created by dileep dhakad betch cse student from  sage university</p>
+      <span class="content-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="#6B6B6B" stroke="#6B6B6B" stroke-width="0.25" d="m1.89 14.768 1.124-9a1.875 1.875 0 0 1 1.861-1.643H21a1.125 1.125 0 0 1 1.125 1.125v8.25A1.125 1.125 0 0 1 21 14.625h-4.268l-3.646 7.293a.38.38 0 0 1-.336.207 3.375 3.375 0 0 1-3.375-3.375v-1.875H3.75a1.874 1.874 0 0 1-1.86-2.107Zm14.985-.893H21a.375.375 0 0 0 .375-.375V5.25A.375.375 0 0 0 21 4.875h-4.125zm-13.969 1.87a1.13 1.13 0 0 0 .844.38h6a.375.375 0 0 1 .375.375v2.25a2.625 2.625 0 0 0 2.398 2.616l3.602-7.204V4.875H4.875a1.125 1.125 0 0 0-1.117.985l-1.125 9a1.13 1.13 0 0 0 .273.884Z"></path></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="kp"><path fill="#000" d="M17.5 1.25a.5.5 0 0 1 1 0v2.5H21a.5.5 0 0 1 0 1h-2.5v2.5a.5.5 0 0 1-1 0v-2.5H15a.5.5 0 0 1 0-1h2.5zm-11 4.5a1 1 0 0 1 1-1H11a.5.5 0 0 0 0-1H7.5a2 2 0 0 0-2 2v14a.5.5 0 0 0 .8.4l5.7-4.4 5.7 4.4a.5.5 0 0 0 .8-.4v-8.5a.5.5 0 0 0-1 0v7.48l-5.2-4a.5.5 0 0 0-.6 0l-5.2 4z"></path></svg> 
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4.385 12c0 .55.2 1.02.59 1.41.39.4.86.59 1.41.59s1.02-.2 1.41-.59c.4-.39.59-.86.59-1.41s-.2-1.02-.59-1.41a1.93 1.93 0 0 0-1.41-.59c-.55 0-1.02.2-1.41.59-.4.39-.59.86-.59 1.41m5.62 0c0 .55.2 1.02.58 1.41.4.4.87.59 1.42.59s1.02-.2 1.41-.59c.4-.39.59-.86.59-1.41s-.2-1.02-.59-1.41a1.93 1.93 0 0 0-1.41-.59c-.55 0-1.03.2-1.42.59s-.58.86-.58 1.41m5.6 0c0 .55.2 1.02.58 1.41.4.4.87.59 1.43.59s1.03-.2 1.42-.59.58-.86.58-1.41-.2-1.02-.58-1.41a1.93 1.93 0 0 0-1.42-.59c-.56 0-1.04.2-1.43.59s-.58.86-.58 1.41" clip-rule="evenodd"></path></svg>
+    </span>
+      </div>
+      <img src="https://static.vecteezy.com/system/resources/previews/011/153/368/original/3d-website-developer-working-on-laptop-illustration-png.png"alt="" class="content1img">
+    </div>
+     <div class="content">
+      <div>
+      <p>this is website of web development</p>
+      <h2>frontend development</h2>
+      <p>this website is created by dileep dhakad betch cse student from  sage university</p>
+            <span class="content-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="#6B6B6B" stroke="#6B6B6B" stroke-width="0.25" d="m1.89 14.768 1.124-9a1.875 1.875 0 0 1 1.861-1.643H21a1.125 1.125 0 0 1 1.125 1.125v8.25A1.125 1.125 0 0 1 21 14.625h-4.268l-3.646 7.293a.38.38 0 0 1-.336.207 3.375 3.375 0 0 1-3.375-3.375v-1.875H3.75a1.874 1.874 0 0 1-1.86-2.107Zm14.985-.893H21a.375.375 0 0 0 .375-.375V5.25A.375.375 0 0 0 21 4.875h-4.125zm-13.969 1.87a1.13 1.13 0 0 0 .844.38h6a.375.375 0 0 1 .375.375v2.25a2.625 2.625 0 0 0 2.398 2.616l3.602-7.204V4.875H4.875a1.125 1.125 0 0 0-1.117.985l-1.125 9a1.13 1.13 0 0 0 .273.884Z"></path></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="kp"><path fill="#000" d="M17.5 1.25a.5.5 0 0 1 1 0v2.5H21a.5.5 0 0 1 0 1h-2.5v2.5a.5.5 0 0 1-1 0v-2.5H15a.5.5 0 0 1 0-1h2.5zm-11 4.5a1 1 0 0 1 1-1H11a.5.5 0 0 0 0-1H7.5a2 2 0 0 0-2 2v14a.5.5 0 0 0 .8.4l5.7-4.4 5.7 4.4a.5.5 0 0 0 .8-.4v-8.5a.5.5 0 0 0-1 0v7.48l-5.2-4a.5.5 0 0 0-.6 0l-5.2 4z"></path></svg> 
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4.385 12c0 .55.2 1.02.59 1.41.39.4.86.59 1.41.59s1.02-.2 1.41-.59c.4-.39.59-.86.59-1.41s-.2-1.02-.59-1.41a1.93 1.93 0 0 0-1.41-.59c-.55 0-1.02.2-1.41.59-.4.39-.59.86-.59 1.41m5.62 0c0 .55.2 1.02.58 1.41.4.4.87.59 1.42.59s1.02-.2 1.41-.59c.4-.39.59-.86.59-1.41s-.2-1.02-.59-1.41a1.93 1.93 0 0 0-1.41-.59c-.55 0-1.03.2-1.42.59s-.58.86-.58 1.41m5.6 0c0 .55.2 1.02.58 1.41.4.4.87.59 1.43.59s1.03-.2 1.42-.59.58-.86.58-1.41-.2-1.02-.58-1.41a1.93 1.93 0 0 0-1.42-.59c-.56 0-1.04.2-1.43.59s-.58.86-.58 1.41" clip-rule="evenodd"></path></svg>
+    </span>
+      </div>
+      <img src="https://tse3.mm.bing.net/th/id/OIP.hrox93v_Tc6rN5zvpOVDzAHaFy?pid=Api&P=0&h=180"alt="" class="content1img">
+    </div>
+     <div class="content">
+      <div>
+      <p>this is website of web development</p>
+      <h2>backend development</h2>
+      <p>this website is created by dileep dhakad betch cse student from  sage university</p>
+            <span class="content-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="#6B6B6B" stroke="#6B6B6B" stroke-width="0.25" d="m1.89 14.768 1.124-9a1.875 1.875 0 0 1 1.861-1.643H21a1.125 1.125 0 0 1 1.125 1.125v8.25A1.125 1.125 0 0 1 21 14.625h-4.268l-3.646 7.293a.38.38 0 0 1-.336.207 3.375 3.375 0 0 1-3.375-3.375v-1.875H3.75a1.874 1.874 0 0 1-1.86-2.107Zm14.985-.893H21a.375.375 0 0 0 .375-.375V5.25A.375.375 0 0 0 21 4.875h-4.125zm-13.969 1.87a1.13 1.13 0 0 0 .844.38h6a.375.375 0 0 1 .375.375v2.25a2.625 2.625 0 0 0 2.398 2.616l3.602-7.204V4.875H4.875a1.125 1.125 0 0 0-1.117.985l-1.125 9a1.13 1.13 0 0 0 .273.884Z"></path></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="kp"><path fill="#000" d="M17.5 1.25a.5.5 0 0 1 1 0v2.5H21a.5.5 0 0 1 0 1h-2.5v2.5a.5.5 0 0 1-1 0v-2.5H15a.5.5 0 0 1 0-1h2.5zm-11 4.5a1 1 0 0 1 1-1H11a.5.5 0 0 0 0-1H7.5a2 2 0 0 0-2 2v14a.5.5 0 0 0 .8.4l5.7-4.4 5.7 4.4a.5.5 0 0 0 .8-.4v-8.5a.5.5 0 0 0-1 0v7.48l-5.2-4a.5.5 0 0 0-.6 0l-5.2 4z"></path></svg> 
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4.385 12c0 .55.2 1.02.59 1.41.39.4.86.59 1.41.59s1.02-.2 1.41-.59c.4-.39.59-.86.59-1.41s-.2-1.02-.59-1.41a1.93 1.93 0 0 0-1.41-.59c-.55 0-1.02.2-1.41.59-.4.39-.59.86-.59 1.41m5.62 0c0 .55.2 1.02.58 1.41.4.4.87.59 1.42.59s1.02-.2 1.41-.59c.4-.39.59-.86.59-1.41s-.2-1.02-.59-1.41a1.93 1.93 0 0 0-1.41-.59c-.55 0-1.03.2-1.42.59s-.58.86-.58 1.41m5.6 0c0 .55.2 1.02.58 1.41.4.4.87.59 1.43.59s1.03-.2 1.42-.59.58-.86.58-1.41-.2-1.02-.58-1.41a1.93 1.93 0 0 0-1.42-.59c-.56 0-1.04.2-1.43.59s-.58.86-.58 1.41" clip-rule="evenodd"></path></svg>
+    </span>
+      </div>
+      <img src="https://tse3.mm.bing.net/th/id/OIP.x5DFuUtzqY1P5hyf8vsODgHaHd?pid=Api&P=0&h=180"alt="" class="content1img">
+    </div>
+     <div class="content">
+      <div>
+      <p>this is website of web development</p>
+      <h2>web development</h2>
+      <p>this website is created by dileep dhakad betch cse student from  sage university</p>
+            <span class="content-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="#6B6B6B" stroke="#6B6B6B" stroke-width="0.25" d="m1.89 14.768 1.124-9a1.875 1.875 0 0 1 1.861-1.643H21a1.125 1.125 0 0 1 1.125 1.125v8.25A1.125 1.125 0 0 1 21 14.625h-4.268l-3.646 7.293a.38.38 0 0 1-.336.207 3.375 3.375 0 0 1-3.375-3.375v-1.875H3.75a1.874 1.874 0 0 1-1.86-2.107Zm14.985-.893H21a.375.375 0 0 0 .375-.375V5.25A.375.375 0 0 0 21 4.875h-4.125zm-13.969 1.87a1.13 1.13 0 0 0 .844.38h6a.375.375 0 0 1 .375.375v2.25a2.625 2.625 0 0 0 2.398 2.616l3.602-7.204V4.875H4.875a1.125 1.125 0 0 0-1.117.985l-1.125 9a1.13 1.13 0 0 0 .273.884Z"></path></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="kp"><path fill="#000" d="M17.5 1.25a.5.5 0 0 1 1 0v2.5H21a.5.5 0 0 1 0 1h-2.5v2.5a.5.5 0 0 1-1 0v-2.5H15a.5.5 0 0 1 0-1h2.5zm-11 4.5a1 1 0 0 1 1-1H11a.5.5 0 0 0 0-1H7.5a2 2 0 0 0-2 2v14a.5.5 0 0 0 .8.4l5.7-4.4 5.7 4.4a.5.5 0 0 0 .8-.4v-8.5a.5.5 0 0 0-1 0v7.48l-5.2-4a.5.5 0 0 0-.6 0l-5.2 4z"></path></svg> 
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4.385 12c0 .55.2 1.02.59 1.41.39.4.86.59 1.41.59s1.02-.2 1.41-.59c.4-.39.59-.86.59-1.41s-.2-1.02-.59-1.41a1.93 1.93 0 0 0-1.41-.59c-.55 0-1.02.2-1.41.59-.4.39-.59.86-.59 1.41m5.62 0c0 .55.2 1.02.58 1.41.4.4.87.59 1.42.59s1.02-.2 1.41-.59c.4-.39.59-.86.59-1.41s-.2-1.02-.59-1.41a1.93 1.93 0 0 0-1.41-.59c-.55 0-1.03.2-1.42.59s-.58.86-.58 1.41m5.6 0c0 .55.2 1.02.58 1.41.4.4.87.59 1.43.59s1.03-.2 1.42-.59.58-.86.58-1.41-.2-1.02-.58-1.41a1.93 1.93 0 0 0-1.42-.59c-.56 0-1.04.2-1.43.59s-.58.86-.58 1.41" clip-rule="evenodd"></path></svg>
+    </span>
+      </div>
+      <img src="https://static.vecteezy.com/system/resources/previews/011/153/368/original/3d-website-developer-working-on-laptop-illustration-png.png"alt="" class="content1img">
+    </div>
+<!-- <div class="content"><h2>Web Development</h2>
+<p>Web development is the process of creating and maintaining websites and web applications.
+It involves designing layouts, writing code, and managing website functionality.
+Frontend development focuses on the user interface using HTML, CSS, and JavaScript.
+Backend development handles servers, databases, and application logic.
+</p>
+</div>
+<div class="content"><h2>Web Development</h2>
+<p>
+Frontend development focuses on the user interface using HTML, CSS, and JavaScript.
+Backend development handles servers, databases, and application logic.
+Web developers ensure websites are responsive, fast, and user-friendly.
+Web development plays an important role in businesses, education, and online communication.</p>
+</div>
+<div class="content"><h2>Web Development</h2>
+<p>Web development is the process of creating and maintaining websites and web applications.
+It involves designing layouts, writing code, and managing website functionality.
+Web developers ensure websites are responsive, fast, and user-friendly.
+Web development plays an important role in businesses, education, and online communication.</p>
+</div>
+<div class="content"><h2>Web Development</h2>
+<p>
+Frontend development focuses on the user interface using HTML, CSS, and JavaScript.
+Backend development handles servers, databases, and application logic.
+Web developers ensure websites are responsive, fast, and user-friendly.
+Web development plays an important role in businesses, education, and online communication.</p>
+</div> -->
+
+  </main>
+  <aside class="right-sidebar">
+    <h1>RIGHT SIDEBAR</h1>
+    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut sit unde consequuntur eos molestias facilis libero dolorem quos perferendis! Animi saepe asperiores hic provident tempore quos assumenda velit nihil suscipit?
+    Eveniet impedit itaque ipsa facere dolor officiis, non possimus magnam sed deserunt repudiandae repellendus esse minus quis iste inventore consequuntur officia est perspiciatis aliquid sequi! Consectetur nostrum repellendus atque doloribus.
+    Sit id, reprehenderit quam voluptatem, deleniti, nisi est architecto magnam ratione culpa impedit at suscipit exercitationem quas dignissimos. Beatae recusandae eligendi dicta adipisci distinctio animi quidem, magni laudantium nulla. Magnam?</P>
+  </aside>
+</div>
+</body>
+</html>

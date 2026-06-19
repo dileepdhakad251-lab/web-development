@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .hero{
+            width: 700px;
+            height: 9vh;
+            margin-left: 200px;
+            margin-top: 100px;
+            background-color:aquamarine;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: Dileepdhakad 3s ease-in-out infinite;
+        }
+        /* @keyframes Dileepdhakad{
+            from{
+                transform: translateX(0px);
+                opacity:1;
+            }
+            to{
+                transform: translateX(800px);
+                opacity: 1;
+            }
+        } */
+    @keyframes Dileepdhakad{
+        0%{
+        transform: translateX(0);
+        opacity: 1;
+        }
+        50%{
+        transform: translateX(500px);
+        opacity: 0.5;
+        }
+        100%{
+        transform: translateX(0);
+        opacity: 0.2;
+      }
+    }
+        .btn{
+            width: 200px;
+            height: 40px;
+            background-color: gray;
+            font-size: 30px;
+            margin-top: 100px;
+            margin-left:200px ;
+            transition: 1s;
+        }
+        .btn:hover{
+             transform: scale(1.8);
+        }
+        .card{
+            width: 300px;
+            height: 300px;
+            margin-top: 100px;
+            margin-left:200px ;
+            background-color: brown;
+            
+            transition: all 1s ease-in;
+        }
+        .card:hover{
+            background-color: yellow;
+            transform: scale(1);
+            scale : 1;
+            transform: rotateY(180deg);
+        }
+        .card-img{
+            width: 300px;
+            height: 300px;
+        }
+        .ball{
+            width: 200px;
+            height: 200px;
+            margin-left: 900px;
+            margin-bottom: 900px;
+            background-color: red;
+            border: none;
+            border-radius: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.9);
+            animation: ds 3s ease-in-out infinite ;
+        } 
+        @keyframes ds{
+        0%{
+        transform: translateY(0);
+        opacity: 1;
+        }
+        50%{
+        transform: translateY(500px);
+        opacity: 1;
+        }
+        100%{
+        transform: translateY(0);
+        opacity: 1;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Hero section </h1>
+    </div>
+    <button class="btn">click</button>
+
+    <div class="card">
+        <div>
+            <img src="https://i.pinimg.com/webp87/1200x/c9/ce/80/c9ce800effcff3ca37dbabe2b7fe0fc1.webp" class="card-img">
+        </div>
+    </div>
+    <div class="ball">ball</div>
+</body>
+</html>

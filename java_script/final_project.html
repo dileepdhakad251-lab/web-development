@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Planner</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        nav{
+            background-color:pink;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:black;
+            margin:0 40px;
+            font-size:18px;
+            font-weight:bold;
+        }
+        a:hover{
+            color: red;
+        }
+
+        .hero{
+            height:80vh;
+            background-color:#ffe4e1;
+            text-align:center;
+            padding-top:150px;
+        }
+
+        .hero h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-bottom:20px;
+        }
+
+        .hero button{
+            padding:12px 25px;
+            font-size:18px;
+            border:none;
+            background-color:hotpink;
+            color:white;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        .services{
+            padding:50px;
+            text-align:center;
+        }
+
+        .services h2{
+            margin-bottom:30px;
+            font-size:35px;
+        }
+
+        .service-box{
+            width:250px;
+            border:1px solid gray;
+            display:inline-block;
+            margin:15px;
+            padding:20px;
+            border-radius:20px;
+        }
+
+        .service-box h3{
+            margin-bottom:10px;
+        }
+        .gallery{
+            padding:50px;
+            text-align:center;
+        }
+
+        .gallery h2{
+            margin-bottom:20px;
+            font-size:35px;
+        }
+
+        .gallery-container{
+             display:flex;
+             justify-content:center;
+             flex-wrap:wrap;
+             gap:20px;
+        }
+
+        .gallery-container img{
+            width:300px;
+            height:200px;
+            border-radius:10px;
+        }
+        .booking{
+            padding:50px;
+            text-align:center;
+        }
+
+       .booking h2{
+            margin-bottom:20px;
+            font-size:35px;
+       }
+
+       .booking form{
+            width:400px;
+            margin:auto;
+        }
+
+        .booking input,
+        .booking select{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+       }
+
+        .booking button{
+           width:100%;
+           padding:12px;
+           background-color:hotpink;
+           color:white;
+           border:none;
+            cursor:pointer;
+           font-size:18px;
+        }
+        .about{
+            padding:50  px;
+              text-align:center;
+            background:#f8f8f8;
+        }
+
+        .about h2{
+             margin-bottom:20px;
+            font-size:35px;
+       }
+       .contact{
+            padding:50px;
+            text-align:center;
+        }
+
+        footer{
+            background-color:black;
+            color:rgb(243, 237, 237);
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Gallery</a>
+        <a href="#">Booking</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Dream Wedding Planner</h1>
+        <p>Plan Your Dream Wedding With Us</p>
+        <button>Book Now</button>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+            <h3>Venue Booking</h3>
+            <p>Best venues for your wedding and events.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Decoration</h3>
+            <p>Beautiful decoration for memorable events.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Photography</h3>
+            <p>Capture every special moment professionally.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Catering</h3>
+            <p>Delicious food and catering services.</p>
+        </div>
+    </section>
+
+<section class="gallery">
+    <h2>Wedding Gallery</h2>
+
+    <div class="gallery-container">
+        <img src="https://i.pinimg.com/736x/6d/e2/fa/6de2fa51c55ad313c11d87f5f5caf3fb.jpg" alt="">
+        <img src="https://i.pinimg.com/736x/f1/e8/a3/f1e8a3dfaa579f6f9e305baa51a5daa4.jpg" alt="">
+        <img src="https://i.pinimg.com/736x/06/11/f1/0611f10f01374859ca467ccde68d307d.jpg" alt="">
+        <img src="https://i.pinimg.com/736x/e6/43/b5/e643b58d3b58b973367c91a838ab8ab5.jpg" alt="">
+    </div>
+</section>
+
+<section class="booking">
+    <h2>Book Your Event</h2>
+
+    <form>
+        <input type="text" placeholder="Enter Your Name">
+
+        <input type="email" placeholder="Enter Your Email">
+
+        <select>
+            <option>Select Event</option>
+            <option>Wedding</option>
+            <option>Engagement</option>
+            <option>Birthday Party</option>
+            <option>Corporate Event</option>
+        </select>
+
+        <input type="date">
+
+        <input type="number" placeholder="Number of Guests">
+
+        <button type="submit">Book Now</button>
+    </form>
+</section>
+
+<section class="about">
+    <h2>About Us</h2>
+    <p>
+    Dream Wedding Planner is an event management company that helps
+    organize weddings and special events. We provide venue booking,
+    decoration, catering, and photography services to make your event
+    memorable and successful.
+</p>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 +91 7470745289</p>
+    <p>📧 wedding/eventplanner@gmail.com</p>
+    <p>📍 Indore, Madhya Pradesh</p>
+</section>
+
+<form>
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button>Login</button>
+</form>
+
+    <footer>
+        <p>© 2026 Dream Wedding Planner | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
